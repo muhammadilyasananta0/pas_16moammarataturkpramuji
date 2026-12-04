@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       title: "PAS Flutter PPLG 3",
-      initialRoute: Routes.menuDrawerPages,
+      initialRoute: Routes.loginPages,
       getPages: Routes.myPages,
     );
   }
@@ -23,3 +23,4 @@ class MyApp extends StatelessWidget {
 //loginPages
 //menuDrawerPages
 //flutter run -d chrome --web-browser-flag "--disable-web-security"
+//flutter run --android-skip-build-dependency-validation
